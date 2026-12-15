@@ -1,0 +1,28 @@
+/* 甲方科技项目管理版简历 · 增补样式 */
+.rv-metrics--4 { grid-template-columns: repeat(4, 1fr); }
+.rv-objective {
+  margin: 0 0 14px;
+  padding: 10px 12px;
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-radius: 6px;
+  font-size: 13px;
+  line-height: 1.65;
+  color: #1e3a8a;
+}
+.rv-objective b { color: #111; }
+.rv-cap-list { display: grid; gap: 6px; margin: 0; padding: 0; list-style: none; }
+.rv-cap-list li { font-size: 12.6px; line-height: 1.65; color: #222; }
+.rv-cap-list b { color: #111; }
+.rv-plan { display: grid; gap: 6px; margin: 0; padding: 0; list-style: none; }
+.rv-plan li { font-size: 12.4px; line-height: 1.62; color: #222; }
+.rv-plan b { color: #111; }
+@media (max-width: 820px) {
+  .rv-metrics--4 { grid-template-columns: repeat(2, 1fr); }
+  .rv-metrics--4 div:nth-child(2n) { border-right: 0; }
+}
+@media print {
+  .rv-contact a[href^="http"]::after { content: ""; }
+  .rv-objective { background: none !important; border-color: #999 !important; }
+  .rv-sec--pagebreak { break-before: page; page-break-before: always; }
+}

@@ -1,0 +1,11 @@
+.archive-banner {
+  background: #0b1220;
+  color: #dbe7f3;
+  font-size: 13.5px;
+  line-height: 1.6;
+  padding: 10px 0;
+}
+.archive-banner .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; }
+.archive-banner b { color: #7dd3fc; }
+.archive-banner a { color: #fff; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.archive-banner a:hover { color: #7dd3fc; }
