@@ -31,6 +31,7 @@
 
 - `index.html`、`styles-business.css`：新的主页面
 - `resume.html`、`resume.pdf`、`resume-biz.css`：甲方版简历（网页 + PDF）
+- `build-resume.py`：重新生成 `resume.html` 与 `resume.pdf`（`python build-resume.py`；PDF 需 reportlab 与本机中文字体，Windows 微软雅黑 / Linux 文泉驿均可）
 - `works.html` 及 `harness.html` / `fde.html` / `ai-agent.html` / `design-engineer.html` 等：原 AI 作品，已加「技术附录」提示并设为不索引
 - `hitech-score` / `hitech-self-assessment/`：高企评分自评工具
 - `og-image.jpg`：社交分享图

@@ -6,7 +6,8 @@
   background: #eff6ff;
   border: 1px solid #bfdbfe;
   border-radius: 6px;
-  font-size: 13px;
+  /* 13px 时末尾「岗」孤字掉到第二行；12.5px 一行放得下（2026-12-21） */
+  font-size: 12.5px;
   line-height: 1.65;
   color: #1e3a8a;
 }
@@ -17,6 +18,9 @@
 .rv-plan { display: grid; gap: 6px; margin: 0; padding: 0; list-style: none; }
 .rv-plan li { font-size: 12.4px; line-height: 1.62; color: #222; }
 .rv-plan b { color: #111; }
+/* 90 天方案每阶段的交付物（2026-12-21 新增） */
+.rv-plan-out { display: block; margin-top: 2px; font-size: 11.6px; line-height: 1.6; color: #555; }
+.rv-proj-links { color: #555; }
 @media (max-width: 820px) {
   .rv-metrics--4 { grid-template-columns: repeat(2, 1fr); }
   .rv-metrics--4 div:nth-child(2n) { border-right: 0; }

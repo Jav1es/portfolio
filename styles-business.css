@@ -128,3 +128,52 @@
   .plan-grid,
   .ai-grid { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* ==========================================================================
+   2026-12-21 专业化修订
+   ========================================================================== */
+
+/* 锚点落点：固定导航实测高 63px，原 scroll-margin-top=0，跳转后标题被遮住 40–60px */
+main > section[id],
+footer[id] { scroll-margin-top: 84px; }
+
+/* 对比度：--amber #d97706 在 #fffbeb 上仅 3.07:1（12.5px 小字不达 WCAG AA 4.5:1）
+   加深到 #b45309 → 实测 4.84:1；加粗词再深一档 #92400e */
+.sample-note { color: #b45309; }
+.sample-note b { color: #92400e; }
+
+/* 代表案例：背景 / 做法 / 结果 三段式（dt 与 dd 首行基线对齐） */
+.biz-points { display: grid; gap: 7px; margin: 0; }
+.biz-points > div {
+  display: grid;
+  grid-template-columns: 2.9em minmax(0, 1fr);
+  gap: 8px;
+  align-items: start;
+}
+.biz-points dt {
+  margin: 0;
+  font-size: 12.5px;
+  font-weight: 800;
+  line-height: 1.9;
+  color: var(--blue);
+  letter-spacing: .02em;
+}
+.biz-points dd {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--txt2);
+}
+/* 第三张案例卡：「我负责」与两个动作链接分两行，不挤在一行折行 */
+.biz-foot--links { display: flex; flex-direction: column; gap: 4px; }
+.biz-links { display: flex; flex-wrap: wrap; gap: 6px 16px; }
+.biz-links a { color: var(--blue); font-weight: 700; }
+
+/* AI 工具卡：两个动作并排（在线试用 / GitHub 仓库） */
+.ai-card .ai-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  margin-top: auto;
+}
+.ai-card .ai-links a { margin-top: 0; }
